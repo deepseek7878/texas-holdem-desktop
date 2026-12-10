@@ -33,8 +33,6 @@ Lexical error on line 8. Unrecognized text.
 ...[C++ 异步登录与用户回调]客户端：基于 Unity 引擎，使用 C# 编
 ---------------------^
 
-For more information, see https://docs.github.com/get-started/writing-on-github/working-with-advanced-formatting/creating-diagrams#creating-mermaid-diagrams
-
 flowchart LR
     A[Unity 客户端] --> B[C# UI 适配器]
     B --> C[Lua 业务界面]
