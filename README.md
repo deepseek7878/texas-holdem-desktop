@@ -61,7 +61,7 @@ external/AsyncUserServerMapCallback.cpp	用户服务器映射回调
 
 ## 产品截图
 
-<img width="1280" height="720" alt="shop" src="https://github.com/user-attachments/assets/d33b8076-37a9-41c5-a142-d0705659b67b" />
+
 <img width="1281" height="720" alt="paizuo" src="https://github.com/user-attachments/assets/e8d39553-6622-40be-b333-d230080404d3" />
 <img width="1280" height="720" alt="mtt" src="https://github.com/user-attachments/assets/2ac57cc0-1116-42f2-8a42-ce971734f67a" />
 <img width="1280" height="720" alt="jingdian" src="https://github.com/user-attachments/assets/e1f12763-46cd-4423-acc8-ce4b4dc448a9" />
@@ -74,7 +74,7 @@ external/AsyncUserServerMapCallback.cpp	用户服务器映射回调
 <img width="1280" height="720" alt="多座竞标赛1" src="https://github.com/user-attachments/assets/851d9eb7-01a5-4b9a-9a40-d728aa7314a0" />
 <img width="1280" height="720" alt="大转盘01 (1)" src="https://github.com/user-attachments/assets/aa9e9ba5-d29e-4c5f-b47b-c613bd841377" />
 <img width="1280" height="720" alt="大厅01" src="https://github.com/user-attachments/assets/6683bd70-9288-48f1-845b-5a123b4cd907" />
-<img width="1280" height="720" alt="保险3" src="https://github.com/user-attachments/assets/fcd18bb2-6e8e-4694-acf7-91eebe26321b" />
+
 <img width="1280" height="720" alt="sng05" src="https://github.com/user-attachments/assets/5fd7f150-cbd5-4238-b476-409acade5839" />
 
 
