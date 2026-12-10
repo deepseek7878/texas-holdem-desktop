@@ -1,4 +1,4 @@
-<img width="1280" height="720" alt="大满贯" src="https://github.com/user-attachments/assets/1b1ad45e-3925-44e0-891a-a69fff4e59d2" /># 德州扑克游戏|德州扑克金币大厅源码｜Unity + Lua UI 与 C++ 登录回调
+大厅源码｜Unity + Lua UI 与 C++ 登录回调
 Texas Holdem Game Source Code · 德州源码 · 德州撲克源碼 · Poker Lobby Source Code
 
 ### 简体中文 | 繁體中文 | English | 图文产品页
