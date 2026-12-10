@@ -61,9 +61,7 @@ external/AsyncUserServerMapCallback.cpp	用户服务器映射回调
 
 ## 产品截图
 
-| 金币大厅活动 | SNG 选场与买入 | 手机号登录 |私人局与俱乐部|
-|---|---|---|
-| ![德州扑克金币大厅宝箱活动](docs/assets/seo/texas-holdem-game-source-code-01.jpg) | ![德州扑克 SNG 选场和买入档位](docs/assets/seo/texas-holdem-game-source-code-02.jpg) | ![德州扑克移动端手机号登录](docs/assets/seo/texas-holdem-game-source-code-03.jpg) |
+
 
 ## 公开源码地图
 
